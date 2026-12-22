@@ -19,8 +19,8 @@ Se o script da planilha for alterado, publique em Implantar >
 Gerenciar implantações > editar > Nova versão (o link não muda).
 
 TESTE APÓS PUBLICAR
-[ ] O site abre com fotos e vídeos
+[ ] O site abre com fotos e os vídeos de Maceió, Porto de Galinhas, Natal e Gramado
 [ ] Preencher o formulário até o fim
 [ ] A linha aparece na planilha em alguns segundos, com a qualificação
-[ ] "CONTINUAR PELO WHATSAPP" abre a conversa com (66) 9220-9985
+[ ] "CONTINUAR PELO WHATSAPP" abre a conversa com (66) 99220-9985
 [ ] Apagar a linha de teste na planilha
